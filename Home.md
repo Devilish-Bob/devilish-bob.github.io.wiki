@@ -4,7 +4,7 @@ Still making this!
 How to find out witch hi to say
 | |awkward|Happy|Meh|
 |-|-|-|-|
-|awkward|Hi?|Hi? :)|Hi :/|
+|awkward|Hi?|Hi? :)|hi :/|
 |happy|Hi? :)|Hi!!|hi :/|
 |meh|hi :/|hi :/|hi :/|
 
